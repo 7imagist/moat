@@ -243,7 +243,7 @@
         <span>降息</span>
         <span class="rate-bar"><input id="rate" type="range" min="-150" max="200" step="25" value="0" aria-label="利率变动"><i id="ratepre" hidden></i><span id="ratehint" hidden></span></span>
         <span>加息</span>
-        <span id="ratenum">今日 · 美债 5.22% · 中债 1.69%</span>
+        <span id="ratenum">今日 · 美债 4.98% · 中债 1.50%</span>
       </div>
       <div class="legend">
         <span title="茅台、腾讯，用来对照"><i class="sw" style="background:var(--purple)"></i>尺子</span>
@@ -259,7 +259,7 @@
   <details>
     <summary>名单与口径</summary>
     <div class="others" id="others"></div>
-    <p class="fine">候选里有一批是「公认护城河宽、近一年明显回调」，另一批是护城河很深、不限价格的对照。不是全市场扫描。估值分大致等于 6 − 0.15 × 预期市盈率，再按增速、本币国债（中债 1.69%、美债 5.22%）和自身历史分位调整。历史分位低只说明比自己过去便宜。护城河先看锁定来自哪里，再用净利率和 ROE 检验；银行和保险改看 ROE。分数到了 3.5 还不够：正文若已写成定价权一般、利润池缩小或客户正在换供应商，就移出「护城河高且便宜」。监管减分，只在它改写赚钱方式的时候。合理股价是把估值吸引力拉回 3.5 时的价格，沿用每 1 分约 6.7 倍预期市盈率的斜率，并随利率条使用同一套敏感度。低估和高估按这个价格相对实时现价。现价、涨跌幅、滚动市盈率和股息大约每分钟从东方财富更新，净利润、毛利率、净利率和 ROE 用近十二个月或最近年报，口径对得上才覆盖原值。预期市盈率按现价相对收录时的价格同比缩放，图上的左右位置跟着动。历史分位随现价重算：现价相对最近收盘缩放滚动市盈率，再看有多少个交易日比这一天更便宜。A 股用每日市盈率，港股和美股用每股收益配上复权股价。不满十年就写上市以来。A 股和港股的收录价是 2026 年 10 月 13 日午盘，美股是 10 月 12 日收盘。这是示意，不是目标价。数据截至 2026 年 10 月 9–13 日，来自 S&P Global、股查查、stockrow 和公司公告。港股通股息预扣约 20%，美股约 10%。网易港股是第二上市，未入港股通。点中一家公司时补上上市以来的轨迹：横轴用年末市盈率按 6 − 0.15 × 市盈率回放，纵轴用现在的护城河分。A 股取每年最后一个交易日的滚动市盈率，港股和美股取财年末股价除以当年每股收益。报表不是美元时，每股收益按财年末汇率换成报价货币；台积电一份美股等于 5 股普通股。亏损或缺口的年份把线断开。</p>
+    <p class="fine">候选里有一批是「公认护城河宽、近一年明显回调」，另一批是护城河很深、不限价格的对照，并补齐了按比尔·阿克曼 8 条标准从标普 500 筛出的 22 家核心与候选公司（9 家已持仓 + 13 家候选）。不是全市场扫描。估值分大致等于 6 − 0.15 × 预期市盈率，再按增速、本币国债（中债 1.50%、美债 4.98%）、周期位置和自身历史分位调整；处在盈利高峰的周期或算力资本开支标的会扣减高峰折价，避免把低预期倍数误判成安全边际。历史分位低只说明比自己过去便宜。护城河先看锁定来自哪里，再用净利率和 ROE 检验；银行和保险改看 ROE。分数到了 3.5 还不够：正文若已写成定价权一般、利润池缩小或客户正在换供应商，就移出「护城河高且便宜」。监管减分，只在它改写赚钱方式的时候。合理股价是把估值吸引力拉回 3.5 时的价格，沿用每 1 分约 6.7 倍预期市盈率的斜率，并随利率条使用同一套敏感度。低估和高估按这个价格相对实时现价。现价、涨跌幅、滚动市盈率和股息大约每分钟从东方财富更新，净利润、毛利率、净利率和 ROE 用近十二个月或最近年报，口径对得上才覆盖原值。预期市盈率按现价相对收录时的价格同比缩放，图上的左右位置跟着动。历史分位随现价重算：现价相对最近收盘缩放滚动市盈率，再看有多少个交易日比这一天更便宜。A 股用每日市盈率，港股和美股用每股收益配上复权股价（港股报表人民币每股收益按历史汇率折成港元）。不满十年就写上市以来。A 股和港股的收录价为 2026 年 10 月 13 日（腾讯音乐、网易云音乐为 10 月 17 日），美股及阿克曼标普 500 名单已更新至 2026 年 12 月 19 日收盘。这是示意，不是目标价。数据来自东方财富、Finviz、S&amp;P Global、stockrow 和公司公告。港股通股息预扣约 20%，美股约 10%。网易港股是第二上市，未入港股通。点中一家公司时补上上市以来的轨迹：横轴用年末市盈率按 6 − 0.15 × 市盈率回放，纵轴用现在的护城河分。A 股取每年最后一个交易日的滚动市盈率，港股和美股取财年末股价除以当年每股收益；报表币种与报价币种不同时按财年末汇率换算，台积电一份美股等于 5 股普通股。亏损或缺口的年份把线断开。</p>
   </details>
 </main>
 <script>
@@ -306,12 +306,12 @@ const C = [
     gap:"造一只插座不难。难的是让「公牛」还值 26% 的净利率。低价牌抢的就是这截溢价。",
     cycle:"墙开跟着装修，地产差时整单可以不做。转换器是替换件，周期弱一些。这是耐用品里最接近耐克利润结构的一家。",
     nike:"溢价还在，购买可以推迟。"},
-  {id:"bkng", name:"Booking", ticker:"BKNG", mkt:"美", v:4.2, m:3.7, kind:"core",
-    pe:"17.7 / 14.4", pct:"约 11%", div:"1.0%（含回购 5.2%）", net:25.5, roe:null, gross:87.2, profit:"72 亿美元", trend:"Q2 调整后 EPS +15%",
-    earn:"住宿和机票成交后的佣金，再叠加支付。直订约六成多，支付覆盖约 73% 的预订额。净资产为负，ROE 不能用。",
+  {id:"bkng", name:"Booking", ticker:"BKNG", mkt:"美", v:4.35, m:3.7, kind:"core",
+    pe:"15.9 / 12.5", pct:"约 11%", div:"1.0%（含回购 5.2%）", net:25.5, roe:null, gross:87.2, profit:"72 亿美元", trend:"Q2 调整后 EPS +15% · 预期 PE 12.5x",
+    earn:"住宿和机票成交后的佣金，再叠加支付。直订约六成多，支付覆盖约 73% 的预订额。零净负债，回购导致净资产为负，ROE 不能用。",
     lock:"酒店同时上架别的平台。旅客留下是因为评价、库存和会员，换 App 只是重新看评价。",
-    gap:"Expedia 赚得了同样的佣金。携程更便宜，但 2025 年被罚 52 亿并要求调整经营，平台怎么抽佣、怎么签酒店被改写了，所以不放在同一档。Booking 也受平台监管，佣金结构还没被同样切开。AI 代理若直接下单会绕开佣金，目前还不到 1% 的间夜。",
-    cycle:"自己没有客房。出行需求下来，订单就少。9 月以来股价跌了约两成，市场在给这种绕开定价。",
+    gap:"Expedia 赚得了同样的佣金。携程更便宜，但 2025 年被罚 52 亿并要求调整经营，平台怎么抽佣、怎么签酒店被改写了，所以不放在同一档。Booking 也受欧洲平台监管，佣金结构还没被同样切开。AI 代理若直接下单会绕开佣金，目前还不到 1% 的间夜。",
+    cycle:"自己没有客房。出行需求下来，订单就少。预期市盈率 12.5 倍、P/FCF 约 12 倍，市场在给新入口绕开定价。",
     nike:"利润率高，新入口还没打开裂口。"},
   {id:"midea", name:"美的集团", ticker:"000333.SZ", mkt:"A", v:4.0, m:3.6, kind:"plain",
     pe:"14.3 / 13.1", pct:"10年 46.4%", div:"5.2%（含回购约 7%）", net:9.5, roe:19.5, gross:26, profit:"443 亿元", trend:"H1 +1.7%，扣非 −25%",
@@ -337,14 +337,14 @@ const C = [
     cycle:"白酒基酒和社会库存已经过剩。高净利率说明还没打到成本价，打掉的是销量。",
     nike:"和五粮液同一层。利润率还在，利润池已经缩小。",
     doubt:"存疑在利润池已经缩小，锁也不深过五粮液。清香没有五年供给锁，全国化靠广告和渠道。净利率 28% 还在，上半年利润 −24%、二季度 −43%。五粮液毛利率和利润额更高，ROE 10% 是钱没有留成股东回报。两家都在 3.5 下面，汾酒放到 3.3。"},
-  {id:"intuit", name:"Intuit", ticker:"INTU", mkt:"美", v:4.1, m:3.6, kind:"edge",
-    pe:"18.4 / 12.6", pct:"约 2%", div:"1.8%", net:21.3, roe:23.6, gross:81, profit:"46 亿美元", trend:"FY27 收入指引 +9%–10%",
+  {id:"intuit", name:"Intuit", ticker:"INTU", mkt:"美", v:4.4, m:3.6, kind:"edge",
+    pe:"15.2 / 10.7", pct:"约 2%", div:"1.8%", net:21.3, roe:23.6, gross:81, profit:"46 亿美元", trend:"FY27 收入指引 +9%–10% · P/FCF 8.1x",
     earn:"QuickBooks 订阅和 TurboTax 报税费。",
     lock:"账套迁走很麻烦，所以小企业会留下。TurboTax 没有账套，今年就能换便宜工具。",
-    gap:"美国会计师群体默认用 QuickBooks。AI 把记账做成对话之后，订阅的必要性会下降。计入股权激励后预期市盈率约 15 倍。",
+    gap:"美国会计师群体默认用 QuickBooks。AI 把记账做成对话之后，订阅的必要性会下降。2026 年 12 月预期市盈率跌到约 10.7 倍，计入股权激励后也明显偏低。",
     cycle:"无产能过剩。有的是席位增长放慢。",
     nike:"当前利润证明锁定还在，增速假设已经下修。"},
-  {id:"hik", name:"海康威视", ticker:"002415.SZ", mkt:"A", v:3.9, m:3.5, kind:"plain",
+  {id:"hik", name:"海康威视", ticker:"002415.SZ", mkt:"A", v:3.5, m:3.5, kind:"plain",
     pe:"18.5 / 17.2", pct:"10年 4.9%", div:"3.5%–3.9%", net:16.9, roe:20.4, gross:47.7, profit:"164 亿元", trend:"H1 +40%",
     earn:"摄像头和平台软件卖给集成商和政企。",
     lock:"已装系统换牌子要重做布线。新项目招标时大华可以进。",
@@ -352,7 +352,7 @@ const C = [
     cycle:"上半年经营现金流 −40%，是备货。项目预算推迟时产线会闲，程度轻于电池。",
     nike:"设备可以推迟采购。约束在制裁，不在口味。",
     doubt:"存疑在新项目和海外市场，不在已装好的摄像头。已装系统换牌子要重做布线，新招标时大华可以进。海外一部分市场被制裁直接关掉。上半年利润 +40%，经营现金流 −40%，是备货，不是需求被锁死。"},
-  {id:"catl", name:"宁德时代", ticker:"300750.SZ", mkt:"A", v:4.6, m:3.5, kind:"plain",
+  {id:"catl", name:"宁德时代", ticker:"300750.SZ", mkt:"A", v:4.25, m:3.5, kind:"plain",
     pe:"16.0 / 12.6", pct:"10年 4.3%", div:"2.8%", net:16.3, roe:24.8, gross:24.5, profit:"850 亿元", trend:"H1 +42%",
     earn:"动力电池和储能。上半年自己接近满产：产能 525GWh、产量 498GWh，利用率约 95%。",
     lock:"车型验证让二供只能一款一款加。合同并不禁止车企培养中创新航、欣旺达或自研。锂价下跌还要联动还给车企。",
@@ -406,21 +406,21 @@ const C = [
     gap:"灌水谁都能做。它守住的是包装水和无糖茶的心智，无糖茶份额远高于康师傅。",
     cycle:"产能不是主矛盾。预期市盈率约 21 倍，估值分 2.9。分位低只说明比自己过去便宜。",
     nike:"护城河宽，价格仍贵。"},
-  {id:"pepsi", name:"百事", ticker:"PEP", mkt:"美", v:3.65, m:3.6, kind:"wide",
-    pe:"15.9 / 14.9", pct:"约 10%", div:"约 4.7%", net:11.1, roe:42.9, gross:54.3, profit:"82 亿美元", trend:"增长在低个位数",
+  {id:"pepsi", name:"百事", ticker:"PEP", mkt:"美", v:3.4, m:3.6, kind:"wide",
+    pe:"17.6 / 16.4", pct:"约 10%", div:"约 4.7%", net:11.1, roe:42.9, gross:54.3, profit:"82 亿美元", trend:"增长在低个位数",
     earn:"饮料和休闲食品。零食货架比可乐更难被替代。",
     lock:"商超货架和餐饮渠道，没有卖身契。",
     gap:"可口可乐在饮料上更强。百事多出来的是零食组合。增长慢，所以护城河只给到 3.6，是宽的下沿。",
-    cycle:"预期市盈率约 15 倍，位置上靠近右上角。没有放进核心，因为证据只是成熟品牌，不是友邦、公牛那种还在拉开的回报。",
-    nike:"又便宜又够宽，但只是下沿，增长慢。"},
-  {id:"adobe", name:"Adobe", ticker:"ADBE", mkt:"美", v:4.8, m:3.1, kind:"other",
-    pe:"13.5 / 9.0", pct:"约 2%", div:"—", net:28.0, roe:55.4, gross:89.3, profit:"71 亿美元", trend:"预期市盈率约 9 倍",
+    cycle:"2026 年 12 月反弹后预期市盈率约 16.4 倍，估值分 3.4，停在右上角外沿。增长停在低个位数，没有放进核心。",
+    nike:"护城河只是下沿，增长慢，反弹后不算便宜。"},
+  {id:"adobe", name:"Adobe", ticker:"ADBE", mkt:"美", v:5.0, m:3.1, kind:"other",
+    pe:"10.9 / 6.7", pct:"约 2%", div:"—", net:28.0, roe:55.4, gross:89.3, profit:"71 亿美元", trend:"预期市盈率约 6.7 倍 · P/FCF 7.5x",
     earn:"创意软件按席位订阅。设计文件和团队流程默认在它的工具里。",
     lock:"老文件和协作习惯还在。新项目可以直接用生成工具出图，不必再开一个席位。",
     gap:"过去别人做不出同等的专业工具。生成式 AI 把一部分出图、改图从按席位软件里拿走了。",
     cycle:"无产能。变化的是席位还能不能按原来的方式收费。",
     nike:"很便宜，是因为席位被切开了。",
-    doubt:"存疑在按席位收费。预期市盈率约 9 倍，10 年分位约 2%，便宜是真的。便宜的原因就是这条护城河正在被生成式 AI 切开，所以护城河分只给 3.1。"},
+    doubt:"存疑在按席位收费。预期市盈率跌到约 6.7 倍、P/FCF 约 7.5 倍，便宜是真的。便宜的原因就是生成式 AI 正在切开这条按席位收费的护城河，所以护城河分只给 3.1。"},
   {id:"dongpeng", name:"东鹏饮料", ticker:"605499.SH", mkt:"A", v:4.0, m:2.6, kind:"other",
     pe:"16.9 / 15.4", pct:"上市以来 3.4%", div:"—", net:21.7, roe:51.6, gross:46.6, profit:"49 亿元", trend:"份额还在抢",
     earn:"能量饮料。靠铺货和价格带拿份额。",
@@ -443,19 +443,19 @@ const C = [
     gap:"别的水电公司有自己的河段，没有第二条长江。",
     cycle:"来水是波动，不是产能过剩。市盈率、市净率处在自身 10 年 63% 和 91% 分位，股息 3.4%。护城河宽，价格已经反映。",
     nike:"物理资产锁死，不便宜。"},
-  {id:"msft", name:"微软", ticker:"MSFT", mkt:"美", v:2.0, m:4.6, kind:"wide",
-    pe:"29.8 / 27.1", pct:"—", div:"—", net:40.3, roe:34, gross:67.9, profit:"1,337 亿美元", trend:"ROE 34%，ROIC 26%",
+  {id:"msft", name:"微软", ticker:"MSFT", mkt:"美", v:3.35, m:4.6, kind:"wide",
+    pe:"23.5 / 18.8", pct:"—", div:"—", net:40.3, roe:34, gross:67.9, profit:"1,337 亿美元", trend:"营业利润率 47% · 预期 PE 18.8x（阿克曼 19x 建仓位）",
     earn:"Office、Windows、Azure 的订阅和云用量。企业按工位和算力付费。",
     lock:"文件、账号、活动目录和管理员习惯都在微软里。迁走是整个公司的 IT 工程。",
     gap:"谷歌、亚马逊能做办公和云。微软多出来的是企业里已经铺开的默认系统。",
-    cycle:"无传统产能过剩。数据中心资本开支很大。预期市盈率约 27 倍，对照 5.2% 的美债没有安全垫，估值分 2.0。",
-    nike:"切换成本真实，价格在最左侧。"},
-  {id:"visa", name:"Visa", ticker:"V", mkt:"美", v:2.1, m:4.6, kind:"wide",
-    pe:"32.8 / 26.7", pct:"—", div:"—", net:50.8, roe:61, gross:97.7, profit:"226 亿美元", trend:"ROE 61%，ROIC 55%",
+    cycle:"无传统产能过剩。AI 数据中心资本开支拉高了 P/FCF（约 56 倍）。2026 年 12 月回调后预期市盈率降到约 18.8 倍，已接近阿克曼 19 倍的建仓位；对照近 5% 的美债停在 3.35，紧贴右上角外沿。",
+    nike:"切换成本真实，价格已大幅回落到分界线外。"},
+  {id:"visa", name:"Visa", ticker:"V", mkt:"美", v:2.35, m:4.6, kind:"wide",
+    pe:"32.7 / 25.0", pct:"—", div:"—", net:50.8, roe:61, gross:97.7, profit:"226 亿美元", trend:"营业利润率 66.5% · ROE 61%",
     earn:"每刷一笔卡抽一点网络费。自己不承担信用卡坏账。",
     lock:"商户、发卡行和持卡人要同时在这个网络上。单方面撤出就刷不了。",
     gap:"万事达是同一生意的另一张网。微信、支付宝在中国把线下支付做掉了，跨境和银行卡网络仍在 Visa。",
-    cycle:"无厂房。消费下滑时笔数变少。预期市盈率约 27 倍，估值分 2.1。",
+    cycle:"无厂房。消费下滑时笔数变少。2026 年 12 月预期市盈率约 25 倍，估值分 2.35。",
     nike:"网络效应很宽，价格不便宜。"},
   {id:"hkex", name:"港交所", ticker:"0388.HK", mkt:"港", v:2.0, m:4.6, kind:"wide",
     pe:"24.2 / 26.5", pct:"PE 0.6%，PB 45%", div:"4.0%", net:62.9, roe:33.6, gross:96.6, profit:"174 亿元", trend:"H1 溢利 +24%",
@@ -464,40 +464,40 @@ const C = [
     gap:"沪深交易所有自己的市场，替代不了港股的上市和南向通道。",
     cycle:"成交额是周期。市盈率 10 年分位 0.6% 是因为盈利创了纪录，预期市盈率 26.5 倍反而高于 TTM。估值分 2.0。",
     nike:"牌照极宽。分位低不等于便宜。"},
-  {id:"spgi", name:"标普全球", ticker:"SPGI", mkt:"美", v:2.7, m:4.5, kind:"wide",
-    pe:"24.8 / 21.6", pct:"—", div:"—", net:30.5, roe:14.3, gross:70.9, profit:"49 亿美元", trend:"ROIC 约 11%",
+  {id:"spgi", name:"标普全球", ticker:"SPGI", mkt:"美", v:2.55, m:4.5, kind:"wide",
+    pe:"26.8 / 23.0", pct:"—", div:"—", net:30.5, roe:14.3, gross:70.9, profit:"49 亿美元", trend:"营业利润率 45.5% · P/FCF 23.7x",
     earn:"信用评级、指数和数据订阅。发债人要评级，基金要跟踪指数。",
     lock:"债券合同里写了用哪家评级。指数成份被写进大量委托，换指数要改基准。",
     gap:"穆迪能评同一笔债。标普多出来的是已被写进合同和基准的那一套。",
-    cycle:"发债量跟着利率走。预期市盈率约 22 倍，估值分 2.7。ROE 14% 并不华丽，宽在替换成本。",
+    cycle:"发债量跟着利率走。预期市盈率约 23 倍，估值分 2.55。ROE 14% 并不华丽，宽在替换成本。",
     nike:"护城河宽，回报率中等，价格已反映。"},
-  {id:"googl", name:"谷歌", ticker:"GOOGL", mkt:"美", v:2.4, m:4.3, kind:"wide",
-    pe:"17.6 / 26.2", pct:"—", div:"—", net:54.8, roe:24.9, gross:60.9, profit:"2,442 亿美元", trend:"ROIC 约 25%；净利率和账面 ROE 都被投资收益抬高",
+  {id:"googl", name:"谷歌", ticker:"GOOGL", mkt:"美", v:3.3, m:4.3, kind:"wide",
+    pe:"14.7 / 18.9", pct:"—", div:"—", net:54.8, roe:24.9, gross:60.9, profit:"2,442 亿美元", trend:"预期 PE 18.9x · 资本开支指引 1,950–2,050 亿美元",
     earn:"搜索广告，加上 YouTube 和云。用户免费，广告主按点击付费。",
     lock:"默认搜索和安卓入口。换搜索引擎没有合同，习惯和分发预装把它留住。",
-    gap:"必应和各类 AI 问答正在分搜索。地图、邮箱、安卓仍绑在一起。",
-    cycle:"无厂房意义上的过剩，数据中心开支指引很高。TTM 市盈率 18 倍被股权投资收益压低，预期市盈率约 26 倍。估值分 2.4。",
-    nike:"入口还在。便宜只出现在被收益扭曲的 TTM 上。"},
-  {id:"meta", name:"Meta", ticker:"META", mkt:"美", v:2.6, m:4.3, kind:"wide",
-    pe:"27.1 / 22.3", pct:"—", div:"—", net:29.8, roe:29.9, gross:81.7, profit:"681 亿美元", trend:"ROE 30%，ROIC 25%",
+    gap:"必应和各类 AI 问答正在分搜索，反垄断救济措施也尚未落地。地图、邮箱、安卓仍绑在一起。",
+    cycle:"资本开支指引抬高到约 2,000 亿美元，把 P/FCF 推高。TTM 市盈率 15 倍被股权投资收益压低；2026 年 12 月回调后预期市盈率降到约 18.9 倍，估值分 3.3，紧贴右上角外沿。",
+    nike:"入口还在，价格已明显回落；硬伤在巨额资本开支和反垄断。"},
+  {id:"meta", name:"Meta", ticker:"META", mkt:"美", v:2.95, m:4.3, kind:"wide",
+    pe:"24.6 / 21.0", pct:"—", div:"—", net:29.8, roe:29.9, gross:81.7, profit:"681 亿美元", trend:"ROE 30% · AI 变现直接落在广告上",
     earn:"脸书、Instagram 上的广告。广告主买的是别人复制不了的社交关系。",
     lock:"好友和内容档案。没有合同，迁到一个空网络等于从零开始。",
-    gap:"抖音、YouTube 在抢注意力。Meta 守住的是已有的社交图，不是全部屏幕时间。",
-    cycle:"广告预算随经济波动。资本开支很高。预期市盈率约 22 倍，估值分 2.6。",
+    gap:"抖音、YouTube 在抢注意力。Meta 守住的是已有的社交图，且把 AI 直接用在现有推荐和广告转化上，不必赌新产品。",
+    cycle:"广告预算随经济波动。AI 资本开支把 P/FCF 推高到约 64 倍。预期市盈率约 21 倍，估值分 2.95。",
     nike:"关系链宽，价格停在左上角。"},
-  {id:"amzn", name:"亚马逊", ticker:"AMZN", mkt:"美", v:2.1, m:4.3, kind:"wide",
-    pe:"21.1 / 28.0", pct:"—", div:"—", net:17.4, roe:30.6, gross:50.8, profit:"1,353 亿美元", trend:"ROIC 12%，自由现金流为负",
+  {id:"amzn", name:"亚马逊", ticker:"AMZN", mkt:"美", v:2.45, m:4.3, kind:"wide",
+    pe:"21.2 / 24.7", pct:"—", div:"—", net:17.4, roe:30.6, gross:50.8, profit:"1,353 亿美元", trend:"ROI 15% · AI 投入使 FCF 短期承压",
     earn:"零售抽成和云（AWS）。零售靠周转，云靠企业工作负载。",
     lock:"卖家评价、履约网络和已经部署在 AWS 上的系统。迁云是重新架构。",
     gap:"沃尔玛能做零售，微软、谷歌能做云。亚马逊同时拥有这两套规模。",
-    cycle:"仓储可以过剩。TTM 市盈率含大额投资收益，预期市盈率约 28 倍，自由现金流为负。估值分 2.1。",
+    cycle:"仓储与算力资本开支巨大，短期自由现金流承压。TTM 市盈率含大额投资收益，预期市盈率约 24.7 倍。估值分 2.45。",
     nike:"规模宽。报表上的便宜来自投资收益。"},
-  {id:"pg", name:"宝洁", ticker:"PG", mkt:"美", v:2.5, m:4.3, kind:"wide",
-    pe:"22.8 / 21.7", pct:"—", div:"—", net:18.4, roe:30.3, gross:50.9, profit:"160 亿美元", trend:"有机增长约 0%，ROIC 22%",
+  {id:"pg", name:"宝洁", ticker:"PG", mkt:"美", v:2.25, m:4.3, kind:"wide",
+    pe:"25.2 / 23.5", pct:"—", div:"—", net:18.4, roe:30.3, gross:50.9, profit:"160 亿美元", trend:"长期增长预期约 4.5%，PEG 5.2",
     earn:"日化品牌的货架价差。单品毛利高，靠复购。",
     lock:"没有合同。消费者下次可以换超市自有品牌。留下是习惯和渠道位置。",
     gap:"联合利华、本地品牌都卖得了洗发水。宝洁多出来的是多品牌组合和全球货架。",
-    cycle:"无重资产周期。有机增长接近零，预期市盈率仍有约 22 倍。估值分 2.5。护城河宽，增长已经停了。",
+    cycle:"无重资产周期。增长停在低个位数，预期市盈率却有约 23.5 倍（PEG 5.2）。估值分 2.25。护城河宽，价格透支了确定性。",
     nike:"品牌组合宽，需求不赶潮流，但也不增长。"},
   {id:"haitian", name:"海天味业", ticker:"603288.SH", mkt:"A", v:2.7, m:4.3, kind:"wide",
     pe:"27.0 / 24.2", pct:"10年 0.8%", div:"约 4%", net:24.6, roe:18.5, gross:39.9, profit:"73 亿元", trend:"H1 利润约 +7%，酱油仅 +5%",
@@ -506,20 +506,20 @@ const C = [
     gap:"厨邦、千禾都能做酱油。海天守住的是餐饮渠道的默认瓶。",
     cycle:"产能可以多，需求跟着餐饮。市盈率处在自身 10 年极低分位，预期仍有约 24 倍。估值分 2.7。",
     nike:"渠道宽。历史低位仍然贵。"},
-  {id:"pzh", name:"片仔癀", ticker:"600436.SH", mkt:"A", v:2.0, m:4.2, kind:"wide",
+  {id:"pzh", name:"片仔癀", ticker:"600436.SH", mkt:"A", v:1.0, m:4.2, kind:"wide",
     pe:"40.2 / 33.4", pct:"10年 3.8%", div:"2.5%", net:22.1, roe:11.7, gross:35.6, profit:"18 亿元", trend:"H1 利润 −24%",
     earn:"锭剂的独家配方和牌照。原料里的天然麝香有配额。",
     lock:"配方和批文别人拿不到同样的一张。消费者可以不买，药本身换不了厂。",
     gap:"其他肝药很多。片仔癀多出来的是这一张准字和原料配额，不是全部用药需求。",
-    cycle:"原料配额是供给约束，不是工厂过剩。预期市盈率约 33 倍，上半年利润 −24%，ROE 12%。护城河分高，利润池在缩小，价格还贵。",
+    cycle:"原料配额是供给约束，不是工厂过剩。预期市盈率约 33 倍，上半年利润 −24%，ROE 12%。护城河分高，利润池在缩小，价格仍贵，估值分 1.0。",
     nike:"稀缺是真的。利润和估值都不支持买在这里。"},
-  {id:"avgo", name:"博通", ticker:"AVGO", mkt:"美", v:2.9, m:4.3, kind:"wide",
-    pe:"46.2 / 20.9", pct:"—", div:"—", net:42.9, roe:44, gross:75.5, profit:"231 亿美元", trend:"另一口径预期市盈率约 43 倍",
+  {id:"avgo", name:"博通", ticker:"AVGO", mkt:"美", v:3.1, m:4.3, kind:"wide",
+    pe:"41.2 / 12.6", pct:"—", div:"—", net:42.9, roe:44, gross:75.5, profit:"231 亿美元", trend:"非 GAAP 预期 12.6x，GAAP 滚动 41x",
     earn:"定制 AI 芯片和收购来的企业软件。大客户把芯片设计绑在它的工艺上。",
     lock:"一颗定制芯片换供应商要重做设计和验证。软件合同到期可以不续。",
     gap:"英伟达卖通用芯片，博通卖按客户改的芯片。客户集中，大单丢了利润就会缺一块。",
-    cycle:"无传统过剩，订单高度集中。调整后预期市盈率约 21 倍，GAAP 口径可以到 40 倍以上，估值分 2.9。护城河 4.3：定制芯片换供应商要重做，净利率 42.9% 是厚价差。软件合同到期可以不续，少一个大客户利润就缺一块，因此低于英伟达。",
-    nike:"定制芯片要重做。客户集中，低于英伟达。"},
+    cycle:"无传统过剩，但订单高度集中，且 51% 的长期增长预期隐含 AI 资本开支周期。调整后预期市盈率约 12.6 倍，GAAP 滚动仍在 40 倍以上；扣除口径与周期高点折价，估值分 3.1。护城河 4.3：定制芯片换供应商要重做，少一个大客户利润就缺一块，低于英伟达。",
+    nike:"定制芯片要重做。客户集中，且含 AI 资本开支周期。"},
   {id:"mindray", name:"迈瑞医疗", ticker:"300760.SZ", mkt:"A", v:3.1, m:4.0, kind:"wide",
     pe:"24.9 / 21.4", pct:"10年 12.6%", div:"2.6%", net:22.9, roe:18.5, gross:59.1, profit:"79 亿元", trend:"H1 利润 −5%，国内 −2%",
     earn:"监护仪、超声这些装进医院的设备，以及其后的试剂和服务。",
@@ -534,19 +534,19 @@ const C = [
     gap:"劳氏是同一模式。本地建材店能抢走零星客户，抢不走全国工程客户的账户。",
     cycle:"装修和利率绑在一起。预期市盈率约 19 倍，估值分 3.1，刚好停在分界线外。",
     nike:"门店网络宽，利率一高需求就推迟。"},
-  {id:"nvda", name:"英伟达", ticker:"NVDA", mkt:"美", v:3.3, m:4.5, kind:"wide",
-    pe:"29.0 / 19.0", pct:"—", div:"—", net:63.7, roe:101.5, gross:74.7, profit:"1,201 亿美元", trend:"ROIC 约 92%，处在开支高峰",
+  {id:"nvda", name:"英伟达", ticker:"NVDA", mkt:"美", v:3.4, m:4.5, kind:"wide",
+    pe:"15.0 / 8.6", pct:"—", div:"—", net:63.7, roe:101.5, gross:74.7, profit:"1,201 亿美元", trend:"ROI 74%，预期 8.6x 是周期高点折价",
     earn:"卖 GPU，以及只能在它的软件栈上顺畅跑的算力。",
     lock:"CUDA 上已经写好的代码。换芯片要把软件重写或重做优化。",
-    gap:"博通的定制芯片、谷歌的 TPU 正在分走一部分训练和推理。通用 GPU 的默认选择仍是它。",
-    cycle:"利润处在全球 AI 资本开支的高峰。预期市盈率约 19 倍，估值分 3.3 就是这个倍数的位置。高峰过去，同样的股价会更贵，这笔账在横轴。护城河 4.5，锁是 CUDA 和整套集群。大客户正在用定制芯片和自研芯片分走一部分训练和推理，因此停在台积电、阿斯麦和苹果下面。",
-    nike:"锁是软件栈。高峰记在估值上。"},
-  {id:"aapl", name:"苹果", ticker:"AAPL", mkt:"美", v:0.7, m:4.6, kind:"wide",
-    pe:"38.8 / 35.3", pct:"—", div:"0.3%", net:26.9, roe:null, gross:46.9, profit:"1,120 亿美元", trend:"2025 财年净利率 26.9%",
+    gap:"博通的定制芯片、谷歌的 TPU 正在分走一部分训练和推理。大客户自研芯片让五年后的毛利率难以看清，通用 GPU 的默认选择仍是它。",
+    cycle:"利润处在全球 AI 资本开支的高峰。2026 年 12 月股价回撤近四成后，预期市盈率跌到约 8.6 倍；但极低倍数正是市场给远期利润可持续性打折的周期信号，不是安全边际。因此在估值分里真正扣除周期高点折价，停在 3.4（对应常态利润约 15–16 倍）。护城河 4.5，锁是 CUDA 和整套集群，停在台积电、阿斯麦和苹果下面。",
+    nike:"锁是软件栈。极低预期倍数是周期顶信号，高峰已折在估值里。"},
+  {id:"aapl", name:"苹果", ticker:"AAPL", mkt:"美", v:1.15, m:4.6, kind:"wide",
+    pe:"37.1 / 32.1", pct:"—", div:"0.3%", net:26.9, roe:null, gross:46.9, profit:"1,120 亿美元", trend:"2025 财年净利率 26.9%",
     earn:"卖 iPhone，以及绑在同一套账号上的应用、云和配件。2025 财年收入 4,162 亿美元，净利润 1,120 亿美元，净利率 26.9%。",
     lock:"换走要换手机、已购应用、手表和家里的无线配件。可以换到安卓，换的是一整套，不是取消一个软件席位。",
     gap:"三星和谷歌卖另一套手机。苹果多出来的是这些设备还在互相认，服务收入贴在已经卖出的装机上。",
-    cycle:"手机出货会波动，服务更稳。2026 年 10 月股价在高点，预期市盈率约 35 倍，估值分 0.7。账面 ROE 被回购抬高，不拿来当证据。",
+    cycle:"手机出货会波动，服务更稳。2026 年 12 月预期市盈率仍有约 32 倍，估值分 1.15。账面 ROE 被回购抬高，不拿来当证据。",
     nike:"锁是一整套设备。价格在图的最左边。"},
   {id:"asml", name:"阿斯麦", ticker:"ASML", mkt:"美", v:-0.3, m:4.8, kind:"wide",
     pe:"67.7 / 42.2", pct:"—", div:"0.5%", net:29.4, roe:50.5, gross:52.8, profit:"96 亿欧元", trend:"2025 年 ROE 50.5%",
@@ -555,12 +555,12 @@ const C = [
     gap:"尼康、佳能还在做较老的光刻。极紫外这一档接不住台积电、三星和英特尔的领先产线。",
     cycle:"订单跟着晶圆厂的资本开支。预期市盈率约 42 倍，估值分 −0.3。护城河和台积电同一档，价格更靠左。",
     nike:"机器是单一来源。贵，是因为买的人没有替代。"},
-  {id:"ma", name:"万事达", ticker:"MA", mkt:"美", v:1.1, m:4.5, kind:"wide",
-    pe:"35.4 / 32.6", pct:"—", div:"0.6%", net:45.6, roe:null, gross:null, profit:"150 亿美元", trend:"2025 年净利率 45.6%",
+  {id:"ma", name:"万事达", ticker:"MA", mkt:"美", v:1.85, m:4.5, kind:"wide",
+    pe:"33.6 / 28.2", pct:"—", div:"0.6%", net:45.6, roe:null, gross:null, profit:"150 亿美元", trend:"营业利润率 59.2% · ROI 58.6%",
     earn:"全球银行卡清算。商户和发卡行要接进同一张网。2025 年净利润 150 亿美元，净利率 45.6%。",
     lock:"一张卡要在全球能刷，就得留在这张网或 Visa 上。商户侧的接入不是一家店单独能换掉的。",
     gap:"Visa 是同一门生意里的另一张网。两家一起占掉跨境和信用卡的默认位置。",
-    cycle:"消费和跨境旅行会波动。预期市盈率约 33 倍，估值分 1.1。账面 ROE 被回购抬高，不拿来当证据。",
+    cycle:"消费和跨境旅行会波动。预期市盈率约 28 倍，估值分 1.85。高账面杠杆与 ROE 来自长期回购压缩权益，不拿来当证据。",
     nike:"和 Visa 是同一张网的两家。价格都不便宜。"},
   {id:"mco", name:"穆迪", ticker:"MCO", mkt:"美", v:1.7, m:4.4, kind:"wide",
     pe:"32.5 / 28.6", pct:"—", div:"0.9%", net:31.9, roe:64.5, gross:74.4, profit:"25 亿美元", trend:"2025 年净利率 31.9%",
@@ -583,12 +583,12 @@ const C = [
     gap:"新的顶级域名很多。人们默认要记的地址仍然是 .com。",
     cycle:"域名注册量增长慢。续约合同约束涨价幅度。预期市盈率约 32 倍，估值分 1.2。账面 ROE 为负，是回购把净资产压低，不拿来当证据。",
     nike:"牌照是 .com。价格不便宜。"},
-  {id:"ko", name:"可口可乐", ticker:"KO", mkt:"美", v:1.9, m:4.2, kind:"wide",
-    pe:"30.1 / 27.6", pct:"—", div:"2.3%", net:27.4, roe:46, gross:61.6, profit:"131 亿美元", trend:"2025 年净利率 27.4%",
+  {id:"ko", name:"可口可乐", ticker:"KO", mkt:"美", v:2.0, m:4.2, kind:"wide",
+    pe:"27.5 / 26.5", pct:"—", div:"2.3%", net:27.4, roe:46, gross:61.6, profit:"131 亿美元", trend:"营业利润率 32% · PEG 3.4",
     earn:"卖浓缩液，装瓶商负责铺货。2025 年净利润 131 亿美元，净利率 27.4%，毛利率 61.6%。",
     lock:"配方和品牌。换一杯饮料不用付违约金，货架和餐饮渠道的默认位置还在。",
     gap:"百事卖另一套饮料和零食。可口可乐多出来的是浓缩液这一层，净利率因此更高。",
-    cycle:"销量随天气和餐饮。预期市盈率约 28 倍，估值分 1.9。",
+    cycle:"销量随天气和餐饮。预期市盈率约 26.5 倍（PEG 3.4），估值分 2.0。",
     nike:"品牌还在，价格不便宜。利润率比百事厚一档。"},
   {id:"lin", name:"林德", ticker:"LIN", mkt:"美", v:1.3, m:4.2, kind:"wide",
     pe:"32.9 / 31.3", pct:"—", div:"1.3%", net:20.8, roe:18.1, gross:48.8, profit:"69 亿美元", trend:"2025 年净利率 20.8%",
@@ -597,20 +597,20 @@ const C = [
     gap:"液化空气、空气产品做同一门生意。林德多出来的是已经铺进厂区的装置。",
     cycle:"工业产量会波动，合同把价格锁住一段。预期市盈率约 31 倍，估值分 1.3。",
     nike:"管道铺进工厂。不便宜。"},
-  {id:"cme", name:"芝商所", ticker:"CME", mkt:"美", v:2.4, m:4.4, kind:"wide",
-    pe:"25.2 / 23.9", pct:"—", div:"4.0%", net:62.5, roe:14.8, gross:null, profit:"41 亿美元", trend:"2025 年净利率 62.5%",
+  {id:"cme", name:"芝商所", ticker:"CME", mkt:"美", v:2.45, m:4.4, kind:"wide",
+    pe:"25.3 / 23.6", pct:"—", div:"4.0%", net:62.5, roe:14.8, gross:null, profit:"41 亿美元", trend:"营业利润率 65.7% · 净利率 62.5%",
     earn:"经营利率和股指期货的交易池。买卖双方要在人多的池子里成交。2025 年净利润 41 亿美元，净利率 62.5%。",
     lock:"流动性在这里。把同一张合约搬到更空的交易所，买卖价差会变差。",
     gap:"洲际交易所等也有交易和清算。利率期货的默认池子仍是芝商所。",
-    cycle:"成交量跟着波动率走。预期市盈率约 24 倍，估值分 2.4。ROE 14.8% 并不华丽，宽在池子搬不走。",
+    cycle:"成交量跟着波动率走，宏观动荡反而放大交易。预期市盈率约 23.6 倍，估值分 2.45。ROE 14.8% 并不华丽，宽在池子搬不走。",
     nike:"和港交所是同一类牌照加流动性。价格已反映。"},
-  {id:"unp", name:"联合太平洋", ticker:"UNP", mkt:"美", v:2.6, m:4.2, kind:"wide",
-    pe:"23.6 / 23.0", pct:"—", div:"2.0%", net:29.1, roe:40.4, gross:79.5, profit:"71 亿美元", trend:"2025 年净利率 29.1%",
+  {id:"unp", name:"联合太平洋", ticker:"UNP", mkt:"美", v:3.05, m:4.2, kind:"wide",
+    pe:"22.0 / 19.5", pct:"—", div:"2.0%", net:29.1, roe:40.4, gross:79.5, profit:"71 亿美元", trend:"营业利润率 40% · 预期 PE 19.5x",
     earn:"经营美国西部铁路。平行的新干线批不下来。2025 年净利润 71 亿美元，净利率 29.1%，ROE 40.4%。",
     lock:"路权、车站和客户专用线。短途可以被卡车分走，长途大宗货还是走铁轨。",
     gap:"BNSF 是西部另一张网。两家之外没有第三条干线。",
-    cycle:"运量跟着工业和粮食。运价受监管。预期市盈率约 23 倍，估值分 2.6。",
-    nike:"路是铺死的。不便宜。"},
+    cycle:"运量跟着工业和大宗商品周期，运价受监管，债务权益比约 1.4 倍。预期市盈率降到约 19.5 倍，估值分 3.05。",
+    nike:"路是铺死的，但货运量绑着商品周期。"},
   {id:"relx", name:"励讯", ticker:"RELX", mkt:"美", v:2.8, m:4.2, kind:"wide",
     pe:"31.0 / 21.4", pct:"—", div:"2.5%", net:21.7, roe:70.6, gross:66.3, profit:"21 亿英镑", trend:"2025 年净利率 21.7%",
     earn:"卖学术数据库和风险数据。2025 年净利润 21 亿英镑，净利率 21.7%。",
@@ -625,7 +625,7 @@ const C = [
     gap:"甲骨文和微软也卖企业系统。已经跑起来的那一套，默认还是留在原地。",
     cycle:"没有厂房周期。客户迁到云上，多半仍是它自己的云。预期市盈率约 28 倍，估值分 1.8。利润率没有微软厚。",
     nike:"核心系统搬一次要数年。价格不便宜。"},
-  {id:"anta", name:"安踏体育", ticker:"2020.HK", mkt:"港", v:4.8, m:3.4, kind:"other",
+  {id:"anta", name:"安踏体育", ticker:"2020.HK", mkt:"港", v:4.4, m:3.4, kind:"other",
     pe:"11", pct:"10年 0.8%", div:"—", net:18.8, roe:21.3, gross:62.3, profit:"160 亿元", trend:"主品牌 +4.8%",
     earn:"运动服饰，靠主品牌和收购来的品牌经营。",
     lock:"没有。下一季可以改买耐克、李宁或新品牌。",
@@ -657,7 +657,7 @@ const C = [
     cycle:"订单跟着品牌库存走。关税和人民币升值已经打到利润。",
     nike:"代工便宜，优势在变薄。",
     doubt:"存疑在制造优势变薄。代工没有品牌定价权。关税和人民币升值一来，利润先掉。估值便宜，护城河只给到 3.0。"},
-  {id:"yumc", name:"百胜中国", ticker:"9987.HK", mkt:"港", v:4.5, m:3.4, kind:"other",
+  {id:"yumc", name:"百胜中国", ticker:"9987.HK", mkt:"港", v:4.0, m:3.4, kind:"other",
     pe:"— / 13", pct:"—", div:"股息+回购约 8%", net:7.8, roe:16.7, gross:20.3, profit:"67 亿元", trend:"同店 +1%，外卖 54%",
     earn:"肯德基、必胜客的加盟和直营。",
     lock:"铺位和品牌。加盟到期可以换牌。外卖平台抽走一部分客流和定价。",
@@ -752,7 +752,63 @@ const C = [
     gap:"腾讯音乐的付费盘大一个数量级，热歌两边都能听。上半年推广费从 1.6 亿增到 3.0 亿，用户还要买。",
     cycle:"会员收入还在涨，客单价被会员结构摊薄。营业利润下降，是获客花费回来了。",
     nike:"社区是辨识度，不是供给锁。",
-    doubt:"存疑在社区还没变成定价权。近十二个月净利率约 21%，毛利率也低于腾讯音乐。不派息。预期市盈率约 10 倍，便宜只是倍数低。护城河分 3.2，因为还在花钱买用户。"}
+    doubt:"存疑在社区还没变成定价权。近十二个月净利率约 21%，毛利率也低于腾讯音乐。不派息。预期市盈率约 10 倍，便宜只是倍数低。护城河分 3.2，因为还在花钱买用户。"},
+  {id:"nflx", name:"奈飞", ticker:"NFLX", mkt:"美", v:3.65, m:3.9, kind:"core",
+    pe:"17.1 / 16.4", pct:"—", div:"—", net:29.7, roe:42.8, gross:50.7, profit:"148 亿美元", trend:"2026 指引营收 +13% · 营业利润率 31.5%",
+    earn:"全球流媒体月费订阅，叠加广告档位。近十二个月净利率约 30%、ROE 43%，P/FCF 约 22 倍。",
+    lock:"用户没有长期合同，随时能退订。留住人的是全球最大的自制与采购片库，以及海量付费盘摊薄单集成本的规模飞轮。",
+    gap:"迪士尼、亚马逊和苹果都能投钱拍剧，但多数靠别的主业补贴流媒体。奈飞靠纯订阅跑出 30% 以上营业利润率，同行很难用同等利润率跟进。",
+    cycle:"无厂房周期，但内容投入持续要花钱，爆款节奏会波动；YouTube 与短视频在分流观看时长。2026 年 12 月预期市盈率约 16.4 倍，进入右上角核心。",
+    nike:"取消无违约金，靠规模和续费率撑起高利润率。"},
+  {id:"uber", name:"优步", ticker:"UBER", mkt:"美", v:3.95, m:3.7, kind:"core",
+    pe:"35.3 / 13.8", pct:"—", div:"—", net:6.1, roe:41.4, gross:43.2, profit:"35 亿美元", trend:"Q3 总预订 +20% · 非 GAAP 营业利润 +38%",
+    earn:"网约车和外卖双边撮合抽佣，加上平台广告。自己不养车队，P/FCF 约 11.7 倍。2025 年报净利含一次性税项收益，2026 年 GAAP 净利受股权投资重估压低。",
+    lock:"司机与乘客的双边密度，加上 Uber One 跨出行和外卖的会员习惯。没有排他合同，但新对手在单城冷启动运力极烧钱。",
+    gap:"Lyft 和 DoorDash 各自只占一条腿或局部市场。优步把出行与配送接在同一张运力网上，自由现金流稳步放大。",
+    cycle:"出行与外卖会随消费波动。真正的中长期风险是无人驾驶（Waymo、特斯拉 Robotaxi）会不会绕开聚合平台直接获客；目前多城仍选择接入优步，议价分配未定，因此护城河停在 3.7。",
+    nike:"双边网络和现金流很强，远期变量在无人驾驶入口。"},
+  {id:"ice", name:"洲际交易所", ticker:"ICE", mkt:"美", v:3.05, m:4.3, kind:"wide",
+    pe:"23.7 / 19.8", pct:"—", div:"1.2%", net:29.6, roe:11.7, gross:null, profit:"42 亿美元", trend:"营业利润率 46.7% · P/FCF 18.7x",
+    earn:"布伦特原油等能源与利率期货交易所、纽交所上市与交易费，加上债券数据与美国房贷后台软件。营业利润率约 47%。",
+    lock:"清算牌照和流动性池子搬不走，嵌进银行与按揭机构的房贷软件系统（Ellie Mae / Black Knight）迁移成本同样很高。",
+    gap:"芝商所是同类对手，但两家各有占死的品种池；能源与跨市场清算的默认网络仍在洲际交易所。",
+    cycle:"大宗与利率越波动，交易量反而越大；房贷软件则受美国按揭利率周期拖累。并购积累的商誉把账面 ROE 压在约 12%。预期市盈率约 19.8 倍，估值分 3.05。",
+    nike:"和标普、芝商所同构的收费型基础设施，价格还不便宜。"},
+  {id:"adp", name:"自动数据处理", ticker:"ADP", mkt:"美", v:2.55, m:4.2, kind:"wide",
+    pe:"27.1 / 23.0", pct:"—", div:"2.3%", net:20.3, roe:72.2, gross:46.6, profit:"45 亿美元", trend:"FY27Q1 收入 +6% · 净利 +11%",
+    earn:"给企业算工资、代缴税和人力资源外包订阅，外加托管客户发薪资金的利息收入。ROI 约 44%，自由现金流像债券票息一样稳。",
+    lock:"发薪和报税一旦出错是重大事故，企业极少为了省一点费率去拆掉已接好的发薪系统，客户留存率常年在 92% 以上。",
+    gap:"Paychex、Workday 都在做同类软件。ADP 多出来的是跨国与中大型企业存量底座和各国合规规则库。",
+    cycle:"就业人数和短端利率会影响增速；降息会让客户发薪浮存金利息变薄。预期市盈率约 23 倍，估值分 2.55。",
+    nike:"切换成本极高的企业底座，价格不算便宜。"},
+  {id:"abnb", name:"爱彼迎", ticker:"ABNB", mkt:"美", v:1.75, m:3.8, kind:"wide",
+    pe:"34.3 / 28.9", pct:"—", div:"—", net:23.0, roe:30.2, gross:83.1, profit:"32 亿美元", trend:"前三季收入 +18% · 净利 +32%",
+    earn:"全球非标住宿双边撮合抽佣，零净负债、轻资产，毛利率 83%、净利率 23%、P/FCF 约 22 倍。",
+    lock:"海量个人房东供给、历史评价体系和品牌直达流量。多数用户直接打开 App 找房，不依赖搜索引擎买量。",
+    gap:"Booking 和 Vrbo 也在做民宿，但个人闲置房源的供给密度与心智仍在爱彼迎手里，非标房源也更难被简单比价。",
+    cycle:"欧美核心城市的短租监管会限制房源供给，出行需求也随宏观波动。预期市盈率约 28.9 倍，估值分 1.75。",
+    nike:"双边网络清晰、现金流干净，价格偏贵。"},
+  {id:"isrg", name:"直觉外科", ticker:"ISRG", mkt:"美", v:1.05, m:4.5, kind:"wide",
+    pe:"48.9 / 33.4", pct:"—", div:"—", net:25.5, roe:16.7, gross:67.2, profit:"30 亿美元", trend:"前三季收入 +21% · 零负债",
+    earn:"达芬奇手术机器人装机，加上每台手术都要消耗的一次性器械与耗材（「剃须刀架 + 刀片」），毛利率 67%、零负债。",
+    lock:"医院资本投入之外，更硬的锁是主刀医生花几年练出来的肌肉记忆和手术认证。换品牌等于让整批外科医生重新培训。",
+    gap:"美敦力和强生都在推手术机器人，但临床数据积累、装机底座和医生生态仍差一代。",
+    cycle:"医院采购预算有周期，耗材复购极稳。长期看竞品获批更多适应症后会分走部分新装机。预期市盈率约 33.4 倍，质量极硬，价格不过关。",
+    nike:"装机、耗材与医生习惯三重锁死，价格很贵。"},
+  {id:"csco", name:"思科", ticker:"CSCO", mkt:"美", v:2.75, m:3.6, kind:"wide",
+    pe:"34.5 / 21.5", pct:"—", div:"1.3%", net:22.3, roe:27.3, gross:64.1, profit:"150 亿美元", trend:"FY27Q1 营收 +24% · AI 网络指引上调至 90 亿美元",
+    earn:"企业园区交换机、路由器、数据中心光互联硬件，叠加并购 Splunk 后的软件订阅与维保。",
+    lock:"大企业网络运维习惯了思科操作系统和认证体系，整网替换停机风险大；但超大规模云数据中心里锁定弱于园区网。",
+    gap:"Arista 在数据中心抢份额，HPE 和华为在企业网竞争。思科靠存量底座和 AI 互联新订单拉回增速。",
+    cycle:"硬件迭代和客户资本开支周期仍在。2026 年增速跳升很大一块来自云厂商 AI 网络开支，过去五年营收均值仅约 5%。预期市盈率约 21.5 倍，估值分 2.75。",
+    nike:"企业网有惯性，硬件周期让可预测性弱于纯软件。"},
+  {id:"jnj", name:"强生", ticker:"JNJ", mkt:"美", v:2.5, m:3.9, kind:"wide",
+    pe:"38.0 / 22.6", pct:"—", div:"2.1%", net:16.2, roe:35.0, gross:67.6, profit:"161 亿美元", trend:"调整后 EPS 指引 11.1 美元 · Q3 计提 55 亿滑石粉和解",
+    earn:"创新药（肿瘤、免疫）和医疗器械（骨科、心血管）双轮驱动，已剥离消费健康业务，年自由现金流约 210 亿美元。",
+    lock:"药品专利保护、漫长的临床审批门槛，以及手术器械在医院科室的使用习惯。",
+    gap:"大型跨国药企都在做新药，强生多出来的是药械分散组合与全球医院渠道，单一产品到期掀不翻整家公司。",
+    cycle:"专利悬崖、美国药价监管和拖延十余年的滑石粉诉讼都是外在变量（2026Q3 计提 55 亿美元和解方案拉低 GAAP 利润）。长期营收增速仅低中个位数，预期 22.6 倍不便宜。",
+    nike:"防御现金流厚，专利与诉讼让远期票息不够省心。"}
 ];
 
 const PRICE = {
@@ -768,17 +824,20 @@ const PRICE = {
   crbeer:{px:19.18, ccy:"HKD", fpe:9.53}, tingyi:{px:11.86, ccy:"HKD", fpe:12.49}, cm:{px:80.35, ccy:"HKD", fpe:11.10},
   baba:{px:106.5, ccy:"HKD", fpe:15.49}, meituan:{px:70.95, ccy:"HKD", fpe:26.53},
   tmusic:{px:34.04, ccy:"HKD", fpe:9.69}, cloudmusic:{px:87.7, ccy:"HKD", fpe:9.67},
-  bkng:{px:158.43, ccy:"USD", fpe:14.26}, zoetis:{px:75.65, ccy:"USD", fpe:12.23}, intuit:{px:305.99, ccy:"USD", fpe:12.78},
-  nike:{px:35.35, ccy:"USD", fpe:26.16}, mcd:{px:235.65, ccy:"USD", fpe:17.84}, pepsi:{px:126.68, ccy:"USD", fpe:14.94},
-  adobe:{px:238.14, ccy:"USD", fpe:8.87}, tsm:{px:444.35, ccy:"USD", fpe:20.00}, msft:{px:541.15, ccy:"USD", fpe:27.39},
-  visa:{px:389.27, ccy:"USD", fpe:26.95}, spgi:{px:412.19, ccy:"USD", fpe:21.86}, googl:{px:352.72, ccy:"USD", fpe:26.19},
-  meta:{px:742.96, ccy:"USD", fpe:23.10}, amzn:{px:259.53, ccy:"USD", fpe:27.65}, pg:{px:153.20, ccy:"USD", fpe:21.95},
-  avgo:{px:354.73, ccy:"USD", fpe:20.47}, hd:{px:290.62, ccy:"USD", fpe:18.87}, nvda:{px:226.32, ccy:"USD", fpe:18.71},
-  aapl:{px:342.57, ccy:"USD", fpe:35.3}, asml:{px:1693.95, ccy:"USD", fpe:42.18}, ma:{px:604.62, ccy:"USD", fpe:32.58},
+  bkng:{px:153.22, ccy:"USD", fpe:12.50}, zoetis:{px:75.65, ccy:"USD", fpe:12.23}, intuit:{px:277.76, ccy:"USD", fpe:10.70},
+  nike:{px:35.35, ccy:"USD", fpe:26.16}, mcd:{px:235.65, ccy:"USD", fpe:17.84}, pepsi:{px:139.37, ccy:"USD", fpe:16.44},
+  adobe:{px:205.09, ccy:"USD", fpe:6.70}, tsm:{px:444.35, ccy:"USD", fpe:20.00}, msft:{px:452.15, ccy:"USD", fpe:18.80},
+  visa:{px:428.21, ccy:"USD", fpe:25.00}, spgi:{px:461.33, ccy:"USD", fpe:23.00}, googl:{px:282.49, ccy:"USD", fpe:18.90},
+  meta:{px:712.46, ccy:"USD", fpe:21.00}, amzn:{px:264.38, ccy:"USD", fpe:24.70}, pg:{px:174.28, ccy:"USD", fpe:23.50},
+  avgo:{px:391.05, ccy:"USD", fpe:12.60}, hd:{px:290.62, ccy:"USD", fpe:18.87}, nvda:{px:141.22, ccy:"USD", fpe:8.60},
+  aapl:{px:337.76, ccy:"USD", fpe:32.10}, asml:{px:1693.95, ccy:"USD", fpe:42.18}, ma:{px:654.80, ccy:"USD", fpe:28.20},
   mco:{px:461.92, ccy:"USD", fpe:28.62}, msci:{px:560.27, ccy:"USD", fpe:29.99}, vrsn:{px:302.06, ccy:"USD", fpe:32.09},
-  ko:{px:91.76, ccy:"USD", fpe:27.58}, lin:{px:492, ccy:"USD", fpe:31.31}, cme:{px:285.38, ccy:"USD", fpe:23.94},
-  unp:{px:283.2, ccy:"USD", fpe:22.95}, relx:{px:36.72, ccy:"USD", fpe:21.43}, sap:{px:219.75, ccy:"USD", fpe:28.19},
-  crm:{px:233.92, ccy:"USD", fpe:15.94}, fico:{px:740, ccy:"USD", fpe:15.24}, unh:{px:378.52, ccy:"USD", fpe:17.76}
+  ko:{px:93.38, ccy:"USD", fpe:26.50}, lin:{px:492, ccy:"USD", fpe:31.31}, cme:{px:312.28, ccy:"USD", fpe:23.60},
+  unp:{px:281.92, ccy:"USD", fpe:19.50}, relx:{px:36.72, ccy:"USD", fpe:21.43}, sap:{px:219.75, ccy:"USD", fpe:28.19},
+  crm:{px:233.92, ccy:"USD", fpe:15.94}, fico:{px:740, ccy:"USD", fpe:15.24}, unh:{px:378.52, ccy:"USD", fpe:17.76},
+  nflx:{px:61.53, ccy:"USD", fpe:16.40}, uber:{px:59.83, ccy:"USD", fpe:13.80}, ice:{px:176.31, ccy:"USD", fpe:19.80},
+  adp:{px:311.02, ccy:"USD", fpe:23.00}, abnb:{px:184.37, ccy:"USD", fpe:28.90}, isrg:{px:417.49, ccy:"USD", fpe:33.40},
+  csco:{px:130.97, ccy:"USD", fpe:21.50}, jnj:{px:254.11, ccy:"USD", fpe:22.60}
 };
 
 const KIND = {ref:"var(--purple)", core:"var(--green)", edge:"var(--blue)", wide:"var(--wide)", plain:"var(--amber)", out:"var(--amber)", warn:"var(--amber)", other:"var(--gray)"};
@@ -792,16 +851,16 @@ let hot = null;
 let rateBp = 0;
 let rateHover = null;
 let geom = null;
-const RATE_X = {cypc:0.35, cm:0.30, shenhua:0.22, pg:0.08, mcd:0.06, nongfu:0.05, msft:0.22, amzn:0.22, googl:0.16, meta:0.12, nvda:0.18, avgo:0.14, adobe:0.16, crm:0.18, meituan:0.12, hd:0.28, midea:0.12, gree:0.12, hik:0.08, gongniu:0.06, hkex:0.12, fico:0.16, spgi:0.08, catl:0.06, aia:-0.42, cmb:-0.38, moutai:-0.08, tencent:-0.04, aapl:0.16, asml:0.20, sap:0.14, ma:0.08};
+const RATE_X = {cypc:0.35, cm:0.30, shenhua:0.22, pg:0.08, mcd:0.06, nongfu:0.05, msft:0.22, amzn:0.22, googl:0.16, meta:0.12, nvda:0.18, avgo:0.14, adobe:0.16, crm:0.18, meituan:0.12, hd:0.28, midea:0.12, gree:0.12, hik:0.08, gongniu:0.06, hkex:0.12, fico:0.16, spgi:0.08, catl:0.06, aia:-0.42, cmb:-0.38, moutai:-0.08, tencent:-0.04, aapl:0.16, asml:0.20, sap:0.14, ma:0.08, nflx:0.12, uber:0.14, ice:0.06, adp:-0.06, abnb:0.16, isrg:0.20, csco:0.08, jnj:0.05};
 const RATE_M = {aia:0.10, cmb:0.08, hd:-0.10, midea:-0.06, gree:-0.06, hik:-0.04, hkex:-0.05, fico:-0.06, gongniu:-0.03, catl:-0.03};
 
 function quadrant(d){ return d.v>=3.5 ? (d.m>=3.5?"tr":"br") : (d.m>=3.5?"tl":"bl"); }
 function frame(){
-  if(mode==="tr") return {x0:3.15, y0:3.15, x1:5.25, y1:5.25};
+  if(mode==="tr") return {x0:3.15, y0:3.15, x1:5.40, y1:5.25};
   if(mode==="tl") return {x0:-0.7, y0:3.15, x1:3.85, y1:5.25};
-  if(mode==="br") return {x0:3.15, y0:1.7, x1:5.25, y1:3.85};
+  if(mode==="br") return {x0:3.15, y0:1.7, x1:5.40, y1:3.85};
   if(mode==="bl") return {x0:1.7, y0:1.7, x1:3.85, y1:3.85};
-  return {x0:-0.55, y0:1.85, x1:5.15, y1:5.15};
+  return {x0:-0.55, y0:1.85, x1:5.35, y1:5.15};
 }
 function renderModes(){}
 function renderKpis(){}
@@ -865,7 +924,7 @@ function moneyNum(n){
 function fairAt(d, bp){
   const q=PRICE[d.id];
   if(!q || !q.px || !q.fpe) return null;
-  const pe=nowFpe(d)||q.fpe;
+  const pe=q.fpe;
   const dur=Math.min(1.55, Math.max(0.4, pe/22));
   const k=bp/100;
   const v=d.v - k*(0.26*dur + (RATE_X[d.id]||0));
@@ -915,9 +974,9 @@ function spotText(d){
 }
 function rateCaption(){
   const bp=rateBp;
-  const us=(5.22+bp/100).toFixed(2);
-  const cn=(1.69+bp/100).toFixed(2);
-  if(!bp) return "今日 · 美债 5.22% · 中债 1.69%";
+  const us=(4.98+bp/100).toFixed(2);
+  const cn=(1.50+bp/100).toFixed(2);
+  if(!bp) return "今日 · 美债 4.98% · 中债 1.50%";
   return `${bp>0?"加息":"降息"} ${Math.abs(bp)}bp · 美债 ${us}% · 中债 ${cn}%`;
 }
 function rateHoverText(bp){
@@ -966,9 +1025,9 @@ function fails(d){
   if(metric==="none") return false;
   const b=C.find(x=>x.id===activeBench());
   if(!b || d.id===b.id) return false;
-  const bv=b[metric];
-  if(bv==null || d[metric]==null) return true;
-  return d[metric]<bv;
+  const bv=liveRatio(b, metric), dv=liveRatio(d, metric);
+  if(bv==null || dv==null) return true;
+  return dv<bv;
 }
 function passes(d){ return metric!=="none" && !fails(d); }
 function plotSize(){
@@ -1994,7 +2053,14 @@ async function bandOverseas(d){
       ccy:r.CURRENCY
     })).filter(r=>r.code==="001" && r.eps>0 && r.date).sort((a,b)=>a.date.localeCompare(b.date));
   }
-  if(d.mkt==="美" && ttm.length){
+  if(d.mkt==="港" && ttm.length){
+    const [hkd, cnh]=await Promise.all([fxCloses("119.USDHKD"), fxCloses("133.USDCNH")]);
+    ttm=ttm.map(p=>{
+      const rate=hkdPerCny(p.date.slice(0,7), hkd, cnh);
+      if(!(rate>0)) return null;
+      return {date:p.date, eps:p.eps*rate, bps:p.bps>0?p.bps*rate:0};
+    }).filter(Boolean);
+  } else if(d.mkt==="美" && ttm.length){
     const spec=fxSpec(ttm.find(p=>p.ccy) && ttm.find(p=>p.ccy).ccy);
     if(spec && spec.bad) return null;
     const fx=spec && spec.sec ? await fxCloses(spec.sec) : null;
@@ -2060,6 +2126,14 @@ function closeAt(closes, ym){
 }
 const FXS = {};
 const TWDY = {1994:26.298,1995:27.288,1996:27.491,1997:32.638,1998:32.216,1999:31.37,2000:33.079,2001:34.999,2002:34.753,2003:33.93,2004:31.655,2005:32.85,2006:32.596,2007:32.443,2008:32.774,2009:31.952,2010:29.099,2011:30.275,2012:29.035,2013:29.825,2014:31.69,2015:32.925,2016:32.437,2017:29.66,2018:30.562,2019:29.91,2020:28.075,2021:27.711,2022:30.574,2023:30.679,2024:32.782,2025:31.333};
+const CNYY = {2000:8.277,2001:8.277,2002:8.277,2003:8.277,2004:8.277,2005:8.070,2006:7.809,2007:7.305,2008:6.835,2009:6.828,2010:6.623};
+function hkdPerCny(ym, hkd, cnh){
+  const h=closeAt(hkd, ym);
+  const c=closeAt(cnh, ym);
+  const u2h=h ? h.close : 7.80;
+  const u2c=c ? c.close : (CNYY[ym.slice(0,4)] || null);
+  return u2c>0 ? u2h/u2c : null;
+}
 const ADS = {tsm:5};
 function fxSpec(ccy){
   const c=String(ccy||"");
@@ -2108,6 +2182,7 @@ async function histOverseas(d){
   if(spec && spec.bad) return [];
   const closes=await histCloses(d);
   const fx=spec && spec.sec ? await fxCloses(spec.sec) : null;
+  const hkFx=d.mkt==="港" ? await Promise.all([fxCloses("119.USDHKD"), fxCloses("133.USDCNH")]) : null;
   const ads=ADS[d.id]||1;
   const year=new Date().getFullYear();
   const pts=[];
@@ -2119,7 +2194,11 @@ async function histOverseas(d){
     const bar=closeAt(closes, date.slice(0,7));
     if(!(eps>0) || !bar) continue;
     let unit=eps*ads;
-    if(spec && spec.twd){
+    if(hkFx){
+      const rate=hkdPerCny(date.slice(0,7), hkFx[0], hkFx[1]);
+      if(!(rate>0)) continue;
+      unit=unit*rate;
+    } else if(spec && spec.twd){
       const rate=await twdPerUsd(date.slice(0,7));
       if(!(rate>0)) continue;
       unit=unit/rate;
@@ -2335,16 +2414,21 @@ function pickPe(row){
   return null;
 }
 function pullQuotes(){
-  const url="https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&np=1&pn=1&pz=200&fields=f2,f3,f9,f12,f114,f115,f133&secids="+secids();
-  fetch(url).then(r=>r.json()).then(j=>{
-    const rows=(j.data&&j.data.diff)||[];
-    const by={};
-    rows.forEach(row=>{
-      const px=+row.f2;
-      if(!px) return;
-      const divRaw=row.f133;
-      by[String(row.f12)]={px, chg:row.f3==null||row.f3==="-"?null:+row.f3, at:Date.now(), peTtm:pickPe(row), divY:divRaw==null||divRaw==="-"?null:+divRaw};
-    });
+  const all=secids().split(",");
+  const chunks=[];
+  for(let i=0;i<all.length;i+=80) chunks.push(all.slice(i,i+80).join(","));
+  const by={};
+  Promise.all(chunks.map(part=>{
+    const url="https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&np=1&pn=1&pz=200&fields=f2,f3,f9,f12,f114,f115,f133&secids="+part;
+    return fetch(url).then(r=>r.json()).then(j=>{
+      ((j.data&&j.data.diff)||[]).forEach(row=>{
+        const px=+row.f2;
+        if(!px) return;
+        const divRaw=row.f133;
+        by[String(row.f12)]={px, chg:row.f3==null||row.f3==="-"?null:+row.f3, at:Date.now(), peTtm:pickPe(row), divY:divRaw==null||divRaw==="-"?null:+divRaw};
+      });
+    }).catch(()=>{});
+  })).then(()=>{
     let n=0;
     C.forEach(d=>{
       const hit=by[quoteKey(d)];
@@ -2353,15 +2437,15 @@ function pullQuotes(){
       n++;
     });
     if(n){ placeAll(); paintStats(); }
-  }).catch(()=>{});
+  });
 }
 function secuCode(d){
   if(d.mkt==="A") return d.ticker;
   if(d.mkt==="港") return quoteKey(d)+".HK";
-  const nas={"MSFT":1,"NVDA":1,"GOOGL":1,"AMZN":1,"META":1,"AVGO":1,"ADBE":1,"INTU":1,"PEP":1,"BKNG":1,"AAPL":1,"ASML":1,"VRSN":1,"CME":1,"LIN":1};
+  const nas={"MSFT":1,"NVDA":1,"GOOGL":1,"AMZN":1,"META":1,"AVGO":1,"ADBE":1,"INTU":1,"PEP":1,"BKNG":1,"AAPL":1,"ASML":1,"VRSN":1,"CME":1,"LIN":1,"NFLX":1,"ADP":1,"ABNB":1,"ISRG":1,"CSCO":1};
   return quoteKey(d)+(nas[quoteKey(d)]?".O":".N");
 }
-function factNum(x){ const n=+x; return isFinite(n)?n:null; }
+function factNum(x){ if(x==null||x==="") return null; const n=+x; return isFinite(n)?n:null; }
 function factYmd(r){ return String(r.REPORT_DATE).slice(0,10); }
 function factProfit(r, mkt){
   if(mkt==="A") return factNum(r.PARENTNETPROFIT);
@@ -2379,8 +2463,7 @@ function factGrossAmt(r, mkt){
 function factAnnual(r, mkt){ return mkt==="A" ? factYmd(r).slice(5,7)==="12" : r.DATE_TYPE_CODE==="001"; }
 function factYtd(r, mkt){
   if(mkt==="A") return true;
-  if(mkt==="港") return r.DATE_TYPE_CODE==="001"||r.DATE_TYPE_CODE==="002"||r.DATE_TYPE_CODE==="003"||r.DATE_TYPE_CODE==="004";
-  return r.DATE_TYPE_CODE==="001"||r.DATE_TYPE_CODE==="002"||r.DATE_TYPE_CODE==="004";
+  return r.DATE_TYPE_CODE==="001"||r.DATE_TYPE_CODE==="002"||r.DATE_TYPE_CODE==="003"||r.DATE_TYPE_CODE==="004";
 }
 function factSlot(a, b, mkt){
   if(factYmd(a).slice(5,7)!==factYmd(b).slice(5,7)) return false;
@@ -2435,7 +2518,7 @@ function absorbFacts(rows, mkt){
     FACT[d.id]={
       profit:p,
       ccy:factCcy(ann, mkt),
-      gross:g==null||d.id==="ma"||d.id==="cme"?null:100*g/rev,
+      gross:g==null||d.id==="ma"||d.id==="cme"||d.id==="ice"?null:100*g/rev,
       net:100*p/rev,
       roe:mkt==="A"?factNum(ann.ROEJQ):factNum(ann.ROE_AVG),
       basis:factBasis(mode, asof),
@@ -2443,19 +2526,25 @@ function absorbFacts(rows, mkt){
     };
   });
 }
+function chunkCodes(list, size){
+  const out=[];
+  for(let i=0;i<list.length;i+=size) out.push(list.slice(i,i+size));
+  return out;
+}
 function pullFacts(){
   const a=C.filter(d=>d.mkt==="A").map(secuCode);
   const h=C.filter(d=>d.mkt==="港").map(secuCode);
   const u=C.filter(d=>d.mkt==="美").map(secuCode);
-  const base="https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=500&sortTypes=-1&sortColumns=REPORT_DATE&";
-  const jobs=[
-    [base+"reportName=RPT_F10_FINANCE_MAINFINADATA&columns=SECUCODE,REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT,XSMLL,XSJLL,ROEJQ&filter="+encodeURIComponent("(SECUCODE in ("+a.map(c=>'"'+c+'"').join(",")+"))"), "A"],
-    [base+"reportName=RPT_HKF10_FN_MAININDICATOR&columns=SECUCODE,REPORT_DATE,DATE_TYPE_CODE,OPERATE_INCOME,HOLDER_PROFIT,GROSS_PROFIT,GROSS_PROFIT_RATIO,NET_PROFIT_RATIO,ROE_AVG&filter="+encodeURIComponent("(SECUCODE in ("+h.map(c=>'"'+c+'"').join(",")+"))"), "港"],
-    [base+"reportName=RPT_USF10_FN_GMAININDICATOR&columns=SECUCODE,REPORT_DATE,DATE_TYPE_CODE,CURRENCY,OPERATE_INCOME,GROSS_PROFIT,PARENT_HOLDER_NETPROFIT,GROSS_PROFIT_RATIO,NET_PROFIT_RATIO,ROE_AVG&filter="+encodeURIComponent("(SECUCODE in ("+u.map(c=>'"'+c+'"').join(",")+"))"), "美"]
-  ];
+  const baseA="https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=50&sortTypes=-1&sortColumns=REPORT_DATE&";
+  const base="https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=300&sortTypes=-1&sortColumns=REPORT_DATE&";
+  const cut="(REPORT_DATE>='2024-01-01')";
+  const jobs=[];
+  chunkCodes(a, 5).forEach(part=>jobs.push([baseA+"reportName=RPT_F10_FINANCE_MAINFINADATA&columns=SECUCODE,REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT,XSMLL,XSJLL,ROEJQ&filter="+encodeURIComponent("(SECUCODE in ("+part.map(c=>'"'+c+'"').join(",")+"))"), "A"]));
+  chunkCodes(h, 12).forEach(part=>jobs.push([base+"reportName=RPT_HKF10_FN_MAININDICATOR&columns=SECUCODE,REPORT_DATE,DATE_TYPE_CODE,OPERATE_INCOME,HOLDER_PROFIT,GROSS_PROFIT,GROSS_PROFIT_RATIO,NET_PROFIT_RATIO,ROE_AVG&filter="+encodeURIComponent("(SECUCODE in ("+part.map(c=>'"'+c+'"').join(",")+"))"+cut), "港"]));
+  chunkCodes(u, 12).forEach(part=>jobs.push([base+"reportName=RPT_USF10_FN_GMAININDICATOR&columns=SECUCODE,REPORT_DATE,DATE_TYPE_CODE,CURRENCY,OPERATE_INCOME,GROSS_PROFIT,PARENT_HOLDER_NETPROFIT,GROSS_PROFIT_RATIO,NET_PROFIT_RATIO,ROE_AVG&filter="+encodeURIComponent("(SECUCODE in ("+part.map(c=>'"'+c+'"').join(",")+"))"+cut), "美"]));
   Promise.all(jobs.map(([url, mkt])=>fetch(url).then(r=>r.json()).then(j=>absorbFacts(j.result&&j.result.data, mkt)).catch(()=>{}))).then(()=>{
     paintStats();
-    if(metric!=="none") renderFilters();
+    if(metric!=="none"){ renderFilters(); paintDots(); }
   });
 }
 pullQuotes();
